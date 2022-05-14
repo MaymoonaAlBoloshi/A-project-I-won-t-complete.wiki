@@ -1,4 +1,15 @@
 
+## Notes
+### Clicking stuff:
+I have an image that is supposed to be my button that will onClick change the scene. here is the snipped on how to listen to click event
+```Javascript
+ this.add.image(window.innerWidth + 120, 450, 'start-btn')
+      .setInteractive()
+      .on(Phaser.Input.Events.GAMEOBJECT_POINTER_DOWN, () => { console.log('pressed') })
+```
+it's weird and long .. need to find a way to abstract and reuse it in a simpler way
+
+
 
 
 ## Interesting encounters 
