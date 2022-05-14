@@ -10,6 +10,16 @@ I have an image that is supposed to be my button that will onClick change the sc
 ```
 it's weird and long .. need to find a way to abstract and reuse it in a simpler way
 
+### Switching Scenes
+1- Create a new scene file 
+2- Add the new scene to the configs, which in my current template can found in `src/game.ts` config object
+```Javascript
+  scene: [PreloadScene, MainScene, Level_1, PreloadLevel_1],
+```
+3- Switch scene. The way I'm doing it is adding it to an onClick event listener. The code in the function is as follows: 
+```javascript
+this.scene.start('Level_1')
+```
 
 
 
